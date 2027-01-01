@@ -6,13 +6,17 @@ Give retired Meta Portal displays a second life as dedicated Home Assistant dash
 [Get PortalRevive for macOS from Releases](https://github.com/PortalRevive/portal-ha-installer/releases). Download the Mac ZIP from the latest v1.4 preview assets, not GitHub’s generated source archives.
 
 ## Getting started
-1. Extract the ZIP and open PortalRevive.app on a Mac you trust. The app is ad-hoc signed, not Apple-notarized.
+1. Verify the ZIP checksum and follow the first-launch guidance below before opening PortalRevive.app on a Mac you trust.
 2. Click **Download official files…**. Review Google’s SDK terms and download the verified official ADB and Home Assistant APK files. This one-time step needs Internet access.
 3. Enable USB debugging on a Portal you own, connect it using a USB data cable, and approve the prompt on the Portal screen.
 4. Click **Check connection**, then **Install & open Home Assistant**.
 5. Connect to your own Home Assistant server and select your dashboard.
 
 After the first setup the installer works offline. The Companion app needs access to your Home Assistant server. If you already have the pinned files, use **Use existing files…**; see the included README for versions and hashes.
+
+## First launch on macOS
+
+The preview is ad-hoc signed, not Apple-notarized. If macOS reports that it cannot verify PortalRevive is free of malware, refer to the [first-launch instructions and ZIP checksum on the release page](https://github.com/PortalRevive/portal-ha-installer/releases/tag/v1.4). Verify the ZIP and review the source before deciding whether to use Apple's per-app **Open Anyway** option in **System Settings → Privacy & Security**. Keep Gatekeeper enabled, and do not open the app if macOS reports it will damage your computer or the checksum differs. [Apple's official guidance](https://support.apple.com/en-us/102445).
 
 ## Features and compatibility
 - Underlying USB workflow tested on Intel and Apple Silicon Macs, Portal Plus and 10-inch Portal displays. The v1.4 download/setup flow was also tested successfully by the project maintainer.
