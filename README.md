@@ -15,7 +15,7 @@ Repurpose a Meta Portal as a dedicated Home Assistant dashboard using a Mac and 
 3. Check connection, then choose Install & open Home Assistant.
 4. Configure Home Assistant using your own server and account.
 
-Tested on Intel and Apple Silicon Macs with Portal Plus. Other Portal models, including 10-inch displays, are not yet verified. The app is ad-hoc signed, not Apple-notarized. Do not install unless you trust and have reviewed the release.
+Tested on Intel and Apple Silicon Macs, with both Portal Plus and 10-inch Portal displays. Other Portal models are not yet verified. The app is ad-hoc signed, not Apple-notarized. Do not install unless you trust and have reviewed the release.
 
 ## Privacy
 The installer has no account requirement, tracking code, or remote-management service. It does not include the developer’s Home Assistant server settings or credentials. USB diagnostic logs may contain your device serial; redact them before filing any public issue.
