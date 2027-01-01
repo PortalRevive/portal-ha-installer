@@ -1,27 +1,33 @@
 # PortalRevive — Portal HA Installer
 
-Repurpose a Meta Portal as a dedicated Home Assistant dashboard using a Mac and USB data cable. This independent community project is not affiliated with Meta or Home Assistant.
+Give retired Meta Portal displays a second life as dedicated Home Assistant dashboards. A free USB installer for Intel and Apple Silicon Macs (macOS 12+). Independent project, not affiliated with Meta, Google, or Home Assistant.
 
-## Features
-- Universal macOS app for Apple Silicon and Intel; requires macOS 12 or newer.
-- Detects a single USB-authorized Portal and checks its reported model.
-- Installs and opens the Home Assistant Companion minimal APK.
-- Opens built-in Portal settings for a manually confirmed factory reset.
-- Can operate offline after local installation assets are ready; the Companion app needs access to your HA server.
+## Download
+[Get PortalRevive for macOS from Releases](https://github.com/PortalRevive/portal-ha-installer/releases). Download the Mac ZIP from the latest v1.4 preview assets, not GitHub’s generated source archives.
 
 ## Getting started
-1. Enable USB debugging on your own Portal, connect the USB data cable, and authorize the Mac on the Portal screen.
-2. Extract the release ZIP and open Portal HA Installer.
-3. Check connection, then choose Install & open Home Assistant.
-4. Configure Home Assistant using your own server and account.
+1. Extract the ZIP and open PortalRevive.app on a Mac you trust. The app is ad-hoc signed, not Apple-notarized.
+2. Click **Download official files…**. Review Google’s SDK terms and download the verified official ADB and Home Assistant APK files. This one-time step needs Internet access.
+3. Enable USB debugging on a Portal you own, connect it using a USB data cable, and approve the prompt on the Portal screen.
+4. Click **Check connection**, then **Install & open Home Assistant**.
+5. Connect to your own Home Assistant server and select your dashboard.
 
-Tested on Intel and Apple Silicon Macs, with both Portal Plus and 10-inch Portal displays. Other Portal models are not yet verified. The app is ad-hoc signed, not Apple-notarized. Do not install unless you trust and have reviewed the release.
+After the first setup the installer works offline. The Companion app needs access to your Home Assistant server. If you already have the pinned files, use **Use existing files…**; see the included README for versions and hashes.
 
-## Privacy
-The installer has no account requirement, tracking code, or remote-management service. It does not include the developer’s Home Assistant server settings or credentials. USB diagnostic logs may contain your device serial; redact them before filing any public issue.
+## Features and compatibility
+- Underlying USB workflow tested on Intel and Apple Silicon Macs, Portal Plus and 10-inch Portal displays. The v1.4 download/setup flow was also tested successfully by the project maintainer.
+- Verifies a single USB-authorized Portal and installs the official minimal Home Assistant Companion app.
+- Opens Portal settings for a user-confirmed factory reset. Factory reset erases local settings, accounts and apps; the installer never issues an erase command.
+- No installer account requirement, subscription, or built-in tracking.
+- Other Portal models are not yet verified. USB debugging must already be available; this does not unlock unsupported devices.
 
-## Dependencies
-Home Assistant Companion for Android: https://github.com/home-assistant/android (Apache-2.0). Android Debug Bridge: https://developer.android.com/tools/releases/platform-tools. Third-party software retains its own license and notices.
+## Privacy and dependencies
+PortalRevive has no access to the developer’s network or credentials. The only setup downloads are the pinned, hash-verified Google Platform-Tools 37.0.1 and Home Assistant Companion 2026.10.1 minimal from the official vendors. The ZIP itself does not redistribute either program. Source code for the installer is included in the application bundle under Contents/Resources. Redact device serial numbers before sharing diagnostics.
+
+- [Google Android Platform-Tools](https://developer.android.com/tools/releases/platform-tools)
+- [Home Assistant Companion for Android](https://github.com/home-assistant/android/releases/tag/2026.10.1)
 
 ## Support
-Downloads will remain free. Optional tips can help support future device compatibility and improvements.
+PortalRevive is free. Optional tips help support maintenance, testing and future releases: [Ko-fi / PortalRevive](https://ko-fi.com/portalrevive). No tip is required to use the app.
+
+Provided as-is without warranty; use on your own devices and review the source and release details before installing.
